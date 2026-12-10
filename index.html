@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Avengers: Trigonometry Universe</title>
+<meta name="claude:search" content="Media pembelajaran interaktif (MPI) trigonometri untuk Matematika kelas X SMA bertema superhero Avengers. Berisi 10 materi, contoh soal, latihan, evaluasi 10 pilihan ganda dan 3 esai, serta refleksi. Tampilan gelap sinematik ala website superhero.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b1a;--cd:#0f1a38;--rd:#e23636;--gd:#f0b429;--bl:#3da5ff;--tx:#e8ecf8;--mu:#93a0c4;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 20% 0,#1a2a5e 0,transparent 45%),radial-gradient(circle at 90% 100%,#4a1020 0,transparent 40%),var(--bg);color:var(--tx);font:15px/1.65 Inter,system-ui,sans-serif;padding-bottom:74px;min-height:100vh}
+h1,h2,h3,.o{font-family:Orbitron,Impact,sans-serif;letter-spacing:.5px;margin:.3em 0}
+h2{font-size:1.15rem;color:var(--gd)}h3{font-size:.95rem;color:var(--bl)}
+.pg{display:none;max-width:860px;margin:auto;padding:16px;animation:in .5s}.pg.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
+#p0.on{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:100vh;max-width:none;background:radial-gradient(ellipse at 50% 120%,#7a1020,transparent 60%)}
+#p0 h1{font-size:clamp(1.6rem,7vw,3.2rem);background:linear-gradient(90deg,var(--rd),var(--gd),var(--bl));-webkit-background-clip:text;background-clip:text;color:transparent;margin:10px 0}
+.st{display:flex;gap:10px;justify-content:center;margin:14px}.st i{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 14px var(--c);animation:pl 2s infinite alternate}
+@keyframes pl{to{transform:scale(1.4);opacity:.6}}
+.card{background:linear-gradient(160deg,var(--cd),#0b1230);border:1px solid #25376e;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 8px 30px #0008}
+.btn,.op,.ch{font:600 14px Inter,sans-serif;color:#fff;background:linear-gradient(135deg,var(--rd),#a01530);border:0;border-radius:10px;padding:10px 16px;cursor:pointer;margin:4px 4px 4px 0;transition:.2s}
+.btn:hover,.op:hover{transform:translateY(-2px);box-shadow:0 0 18px var(--rd)}
+.btn.g{background:#22305e}.op{display:block;width:100%;text-align:left;background:#16234a;border:1px solid #2c3f7a}
+.op.ok{background:#146c3a}.op.no{background:#7a1a2a}
+.ch{background:#16234a;padding:8px 13px;border:1px solid #2c3f7a}.ch.a{background:var(--gd);color:#111}
+.bd{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,var(--c),#000 160%);font:800 14px Orbitron;border:2px solid var(--gd);box-shadow:0 0 14px var(--c);flex:none}
+.hd{display:flex;gap:12px;align-items:center}
+.sp{background:#16234a;border-left:4px solid var(--gd);border-radius:10px;padding:10px 14px;margin:10px 0}
+.fm{font:600 15px Orbitron;text-align:center;background:#0a1330;border:1px dashed var(--bl);border-radius:10px;padding:12px;margin:10px 0;color:var(--gd)}
+.sol{display:none;background:#0d2a1e;border-left:4px solid #34d17a;padding:8px 12px;border-radius:8px;margin-top:6px}.sol.sh{display:block}
+table{border-collapse:collapse;width:100%;font-size:13px;text-align:center}td,th{border:1px solid #2c3f7a;padding:5px}th{background:#1b2d5a;color:var(--gd)}
+input[type=text],textarea,select{width:100%;background:#0a1330;color:var(--tx);border:1px solid #2c3f7a;border-radius:8px;padding:10px;font:inherit;margin:4px 0}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mini{font-size:13px;color:var(--mu)}
+.tree{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}.tree .btn{background:#16234a;border:1px solid var(--bl)}
+.root{text-align:center;font:800 1rem Orbitron;color:var(--gd);padding:12px;border:2px solid var(--gd);border-radius:12px;margin:auto;width:max-content;max-width:100%}
+#nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:4px;overflow-x:auto;background:#050813ee;backdrop-filter:blur(10px);border-top:1px solid #25376e;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));z-index:9}
+#nav button{flex:none;background:none;border:0;color:var(--mu);font:600 12px Inter;padding:6px 10px;border-radius:8px;cursor:pointer}#nav button.a{color:#111;background:var(--gd)}
+#pb{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:linear-gradient(90deg,var(--rd),var(--gd));z-index:10;transition:.5s}
+#mb{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));z-index:10;border-radius:50%;width:40px;height:40px;border:1px solid var(--gd);background:#0a1330;color:#fff;cursor:pointer}
+svg{max-width:100%}
+</style></head><body>
+<div id="pb"></div><button id="mb" onclick="mus()" title="Musik">🔇</button>
+
+<section id="p0" class="pg on">
+<svg viewBox="0 0 120 200" width="110"><path d="M60 5 72 40 70 70 80 90 78 140 90 160 88 195H32L30 160 42 140 40 90 50 70 48 40Z" fill="#12203f" stroke="#f0b429" stroke-width="2"/><text x="60" y="128" text-anchor="middle" fill="#e23636" font-size="38" font-family="Orbitron" font-weight="800">A</text></svg>
+<div class="mini o">STARK TECHNOLOGY PRESENTS</div>
+<h1>AVENGERS:<br>TRIGONOMETRY UNIVERSE</h1>
+<p>Media Pembelajaran Interaktif · Matematika Kelas X SMA</p>
+<div class="st" id="stones"></div>
+<button class="btn o" style="font-size:16px;padding:14px 30px" onclick="mus();go(1)">▶ MULAI MISI</button>
+<p class="mini">Aktifkan suara 🎵 untuk musik orisinal bergaya superhero</p>
+</section>
+
+<section id="p1" class="pg">
+<h1 class="o" style="font-size:1.5rem">Selamat Datang, <span style="color:var(--rd)">Avenger</span>!</h1>
+<p>Bumi membutuhkan ahli trigonometri! Belajar bersama para Avengers: pahami sudut, segitiga siku-siku, sin–cos–tan, hingga menghitung tinggi gedung seperti seorang insinyur Stark Industries.</p>
+<div class="card"><h3>Progres Belajar</h3><div style="background:#0a1330;border-radius:8px;height:14px"><div id="pr" style="height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--rd),var(--gd));transition:.5s"></div></div><p class="mini" id="pt"></p></div>
+<button class="btn" onclick="go(4)">📘 Mulai Materi</button><button class="btn g" onclick="go(3)">🗺 Peta Konsep</button>
+<h2>Tim Pengajar</h2><div class="g3" id="team"></div>
+</section>
+
+<section id="p2" class="pg">
+<h2>Identitas Pembelajaran</h2>
+<div class="card"><table><tr><th>Mata Pelajaran</th><td>Matematika</td></tr><tr><th>Kelas / Fase</th><td>X SMA / Fase E</td></tr><tr><th>Materi</th><td>Trigonometri (perbandingan pada segitiga siku-siku)</td></tr></table></div>
+<h2>Tujuan Pembelajaran</h2>
+<div class="card"><p>Setelah belajar, peserta didik mampu:</p><ol><li>Memahami konsep dasar trigonometri.</li><li>Memahami sudut dan pengukurannya.</li><li>Menentukan nilai sinus, cosinus, dan tangen.</li><li>Mengidentifikasi sisi depan, samping, dan miring segitiga siku-siku.</li><li>Menentukan nilai perbandingan trigonometri.</li><li>Menggunakan sudut istimewa.</li><li>Menyelesaikan masalah kontekstual dengan trigonometri.</li></ol></div>
+</section>
+
+<section id="p3" class="pg"><h2>Peta Konsep</h2><p class="mini">Ketuk simpul untuk membuka materinya.</p>
+<div class="root">TRIGONOMETRI</div><div style="text-align:center;color:var(--gd)">▼</div><div class="tree" id="map"></div></section>
+
+<section id="p4" class="pg"><h2>Materi Pembelajaran</h2><div id="mc"></div></section>
+<section id="p5" class="pg"><h2>Contoh Soal &amp; Pembahasan</h2><div id="cc"></div></section>
+<section id="p6" class="pg"><h2>Latihan Interaktif</h2><div id="lc"></div></section>
+<section id="p7" class="pg"><h2>Evaluasi Akhir</h2><div id="ec"></div></section>
+<section id="p8" class="pg"><h2>Refleksi</h2><div id="rc"></div></section>
+<section id="p9" class="pg"><h2>Profil Pengembang</h2><div id="pc"></div></section>
+<nav id="nav" style="display:none"></nav>
+
+<script>
+const $=s=>document.querySelector(s);
+const CH={IM:["Iron Man","#e23636","Sin, cos, tan"],CA:["Captain America","#2f6fd6","Segitiga siku-siku"],TH:["Thor","#e8c13a","Sudut istimewa"],HK:["Hulk","#2fb65a","Latihan hitungan"],DS:["Doctor Strange","#c0392b","Identitas trigonometri"],BW:["Black Widow","#555e7a","Teka-teki matematika"],TN:["Thanos","#8e44ad","Bos evaluasi akhir"]};
+const bd=k=>`<span class="bd" style="--c:${CH[k][1]}">${k}</span>`;
+const S={m:new Set(),l:0,e:0,r:0,cur:0,c:0};
+$('#stones').innerHTML=['#f5c542','#3da5ff','#e23636','#a45cff','#34d17a','#ff8a2b'].map(c=>`<i style="--c:${c}"></i>`).join('');
+$('#team').innerHTML=Object.keys(CH).map(k=>`<div class="card hd">${bd(k)}<div><b>${CH[k][0]}</b><br><small class="mini">${CH[k][2]}</small></div></div>`).join('');
+const TB=`<table><tr><th>θ</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr><tr><th>sin</th><td>0</td><td>½</td><td>½√2</td><td>½√3</td><td>1</td></tr><tr><th>cos</th><td>1</td><td>½√3</td><td>½√2</td><td>½</td><td>0</td></tr><tr><th>tan</th><td>0</td><td>⅓√3</td><td>1</td><td>√3</td><td>tak terdef.</td></tr></table>`;
+const M=[
+["Pengertian Trigonometri","IM",`Trigonometri berasal dari bahasa Yunani <i>trigonon</i> (segitiga) dan <i>metron</i> (ukuran). Cabang matematika ini mempelajari hubungan antara sudut dan panjang sisi segitiga, terutama segitiga siku-siku.`,`Trigonometri = ukuran segitiga`,[["Segitiga siku-siku bersisi tegak 6 cm dan 8 cm. Berapa panjang sisi miringnya?","c² = 6² + 8² = 36 + 64 = 100 → c = 10 cm."],["Sisi miring 13 cm dan satu sisi tegak 5 cm. Berapa sisi tegak lainnya?","b² = 13² − 5² = 169 − 25 = 144 → b = 12 cm."]],["Trigonometri mempelajari hubungan …",["sudut dan sisi segitiga","luas lingkaran","volume kubus"],0]],
+["Sudut dan Pengukurannya","CA",`Sudut diukur dalam <b>derajat</b> (°) atau <b>radian</b> (rad). Satu putaran penuh = 360° = 2π rad, setengah putaran = 180° = π rad.`,`θ rad = θ° × π/180<br>θ° = θ rad × 180/π`,[["Ubah 135° ke radian.","135 × π/180 = 3π/4 rad."],["Ubah 5π/6 rad ke derajat.","5π/6 × 180/π = 150°."]],["60° sama dengan … rad",["π/3","π/6","π/2"],0]],
+["Segitiga Siku-siku","CA",`Segitiga siku-siku punya satu sudut 90°. Sisi di hadapan sudut siku-siku adalah sisi miring (terpanjang). Hubungan ketiga sisinya dijelaskan Teorema Pythagoras.`,`a² + b² = c²  (c = sisi miring)`,[["Sisi tegak 7 dan 24. Tentukan sisi miring.","c² = 49 + 576 = 625 → c = 25."],["Sisi miring 17 dan satu sisi 8. Tentukan sisi lainnya.","b² = 289 − 64 = 225 → b = 15."]],["Tripel Pythagoras yang benar:",["3, 4, 6","5, 12, 13","6, 7, 8"],1]],
+["Sisi Depan, Samping, Miring","CA",`Terhadap sudut θ: <b>sisi depan</b> berada di hadapan θ; <b>sisi samping</b> menempel pada θ (selain sisi miring); <b>sisi miring</b> di hadapan sudut 90°. Nama sisi berubah jika sudut acuan berpindah.`,`depan (de) · samping (sa) · miring (mi)`,[["ABC siku-siku di B. Terhadap sudut A, mana sisi depan dan samping?","Depan A = BC, samping A = AB, miring = AC."],["Pada segitiga yang sama, terhadap sudut C?","Depan C = AB, samping C = BC, miring tetap AC."]],["Sisi miring berada di hadapan sudut …",["30°","90°","60°"],1]],
+["Sinus, Cosinus, Tangen","IM",`Tiga perbandingan utama pada segitiga siku-siku. Nilainya hanya bergantung pada besar sudut, bukan ukuran segitiga. Ingat: <b>SOH-CAH-TOA</b>. Geser sudut di Lab Stark ini:<div id="lab"></div>`,`sin θ = de/mi<br>cos θ = sa/mi<br>tan θ = de/sa`,[["Sisi depan 3, samping 4, miring 5. Tentukan sin, cos, tan θ.","sin θ = 3/5, cos θ = 4/5, tan θ = 3/4."],["Sisi depan 5, samping 12, miring 13. Tentukan sin, cos, tan θ.","sin θ = 5/13, cos θ = 12/13, tan θ = 5/12."]],["cos θ = …",["de/mi","sa/mi","de/sa"],1]],
+["Hubungan sin, cos, tan","IM",`Tangen adalah hasil bagi sinus dan cosinus. Sinus suatu sudut sama dengan cosinus sudut penyikunya (komplemen).`,`tan θ = sin θ / cos θ<br>sin(90° − θ) = cos θ`,[["Jika sin θ = 3/5 dan cos θ = 4/5, tentukan tan θ.","tan θ = (3/5) ÷ (4/5) = 3/4."],["Nyatakan sin 70° dalam cosinus.","sin 70° = cos(90° − 70°) = cos 20°."]],["tan θ = …",["cos θ / sin θ","sin θ / cos θ","sin θ × cos θ"],1]],
+["Sudut Istimewa","TH",`Kuasai tabel kekuatan Thor ini! Pola sin: √0/2, √1/2, √2/2, √3/2, √4/2 untuk 0°, 30°, 45°, 60°, 90°. Nilai cos adalah kebalikan urutannya.<br><br>${TB}`,`sin 30° = cos 60° = ½<br>sin 60° = cos 30° = ½√3`,[["Hitung sin 30° × cos 60°.","½ × ½ = ¼."],["Hitung sin 45° + cos 45°.","½√2 + ½√2 = √2."]],["tan 45° = …",["0","1","√3"],1]],
+["Identitas Dasar Trigonometri","DS",`Dari Teorema Pythagoras pada segitiga dengan sisi miring 1, diperoleh identitas yang berlaku untuk semua sudut. (sec θ = 1/cos θ)`,`sin²θ + cos²θ = 1<br>1 + tan²θ = sec²θ`,[["sin θ = 3/5 (θ lancip). Tentukan cos θ.","cos²θ = 1 − 9/25 = 16/25 → cos θ = 4/5."],["Tunjukkan sin²30° + cos²30° = 1.","(½)² + (½√3)² = ¼ + ¾ = 1 ✔"]],["sin²θ + cos²θ = …",["0","1","tan θ"],1]],
+["Penerapan dalam Kehidupan","IM",`Arsitek, insinyur, navigator, dan pembuat game memakai trigonometri untuk kemiringan atap, panjang tangga, tinggi gedung, jalur pesawat, hingga posisi GPS.`,`tinggi = panjang miring × sin θ`,[["Tangga 5 m membentuk sudut 60° dengan tanah. Berapa tinggi ujungnya?","t = 5 × sin 60° = 5 × ½√3 = 2,5√3 ≈ 4,33 m."],["Ramp berkemiringan 30° harus naik 1,5 m. Berapa panjang ramp?","sin 30° = 1,5/L → L = 1,5 ÷ ½ = 3 m."]],["Tinggi ujung tangga sepanjang L pada sudut θ:",["L cos θ","L sin θ","L tan θ"],1]],
+["Menghitung Tinggi dan Jarak","CA",`<b>Sudut elevasi</b> adalah sudut antara garis mendatar dan garis pandang ke atas. Dengan jarak mendatar d dan sudut elevasi θ, tinggi objek dihitung dengan tangen (tambahkan tinggi mata bila ada).`,`tinggi = d × tan θ`,[["Jarak ke kaki menara 20 m, sudut elevasi puncak 45°. Tinggi menara?","t = 20 × tan 45° = 20 × 1 = 20 m."],["Jarak 30√3 m, sudut elevasi 30°. Tinggi?","t = 30√3 × ⅓√3 = 30 m."]],["Tinggi = jarak mendatar × …",["sin θ","cos θ","tan θ"],2]]];
+
+$('#map').innerHTML=M.map((m,i)=>`<button class="btn" onclick="gM(${i})">${i+1}. ${m[0]}</button>`).join('');
+const NV=["Beranda","Tujuan","Peta","Materi","Contoh","Latihan","Evaluasi","Refleksi","Profil"];
+$('#nav').innerHTML=NV.map((n,i)=>`<button onclick="go(${i+1})">${n}</button>`).join('');
+function prog(){const p=Math.round((S.m.size+S.l+S.e+S.r)/13*100);$('#pb').style.width=p+'%';$('#pr').style.width=p+'%';$('#pt').textContent=`${p}% selesai · ${S.m.size}/10 materi · latihan ${S.l?'✔':'–'} · evaluasi ${S.e?'✔':'–'} · refleksi ${S.r?'✔':'–'}`}
+function go(n){document.querySelectorAll('.pg').forEach((p,i)=>p.classList.toggle('on',i==n));$('#nav').style.display=n?'flex':'none';document.querySelectorAll('#nav button').forEach((b,i)=>b.classList.toggle('a',i==n-1));scrollTo(0,0);({4:rM,5:rC,6:rL,7:rE,8:rR,9:rP})[n]?.();prog()}
+function gM(i){S.cur=i;go(4)}
+const chips=(i,f)=>`<div>${M.map((m,j)=>`<button class="ch ${j==i?'a':''}" onclick="${f}(${j})">${j+1}</button>`).join('')}</div>`;
+function rM(i=S.cur){S.cur=i;S.m.add(i);const m=M[i],q=m[5];$('#mc').innerHTML=chips(i,'rM')+`<div class="card"><div class="hd">${bd(m[1])}<div><h2 style="margin:0">${i+1}. ${m[0]}</h2><small class="mini">Dijelaskan oleh ${CH[m[1]][0]}</small></div></div><div class="sp">${m[2]}</div><div class="fm">${m[3]}</div><p class="mini">Contoh soal ada di menu <b>Contoh</b>.</p><h3>Cek Cepat</h3><p>${q[0]}</p>${q[1].map((o,k)=>`<button class="op" onclick="mq(this,${k},${q[2]})">${o}</button>`).join('')}<div id="fb"></div></div><button class="btn g" onclick="rM(${Math.max(0,i-1)})">◀ Sebelumnya</button><button class="btn" onclick="rM(${Math.min(9,i+1)})">Berikutnya ▶</button>`;if(i==4)lab();prog()}
+function mq(b,k,a){const ok=k==a;b.classList.add(ok?'ok':'no');$('#fb').innerHTML=ok?'✅ Tepat sekali, Avenger!':'❌ Belum tepat, baca penjelasan lagi lalu coba pilihan lain.'}
+function lab(){$('#lab').innerHTML=`<svg id="ls" viewBox="0 0 220 190" width="260"></svg><input type="range" id="sl" min="5" max="85" value="37" style="width:100%"><div id="lv" class="fm"></div>`;const u=()=>{const t=+$('#sl').value,r=t*Math.PI/180,L=165,A=[20,178],B=[20+L*Math.cos(r),178],C=[B[0],178-L*Math.sin(r)];$('#ls').innerHTML=`<polygon points="${A} ${B} ${C}" fill="#1b2d5a" stroke="#f0b429" stroke-width="2"/><text x="${A[0]+22}" y="172" fill="#fff" font-size="12">θ</text><text x="${(A[0]+B[0])/2}" y="190" fill="#3da5ff" font-size="11" text-anchor="middle">samping</text><text x="${B[0]-4}" y="${(B[1]+C[1])/2}" fill="#e23636" font-size="11" text-anchor="end">depan</text><text x="${(A[0]+C[0])/2-6}" y="${(A[1]+C[1])/2-6}" fill="#f0b429" font-size="11" text-anchor="end">miring</text>`;$('#lv').innerHTML=`θ = ${t}°<br>sin = ${Math.sin(r).toFixed(3)} · cos = ${Math.cos(r).toFixed(3)} · tan = ${Math.tan(r).toFixed(3)}`};$('#sl').oninput=u;u()}
+function rC(i=S.c){S.c=i;const m=M[i];$('#cc').innerHTML=chips(i,'rC')+`<h3>${i+1}. ${m[0]}</h3><div class="fm">${m[3]}</div>`+m[4].map((e,n)=>`<div class="card"><b>Contoh ${n+1}</b><p>${e[0]}</p><button class="btn g" onclick="this.nextElementSibling.classList.toggle('sh')">Lihat Penyelesaian</button><div class="sol"><b>Penyelesaian:</b><br>${e[1]}</div></div>`).join('')}
+let H,hc=0;
+function nH(){const T=[[3,4,5],[5,12,13],[8,15,17],[7,24,25],[6,8,10]],t=T[Math.random()*5|0],sw=Math.random()<.5,a=sw?t[1]:t[0],b=sw?t[0]:t[1],c=t[2],f=['sin','cos','tan'][Math.random()*3|0];H={v:f=='sin'?a/c:f=='cos'?b/c:a/b,f};$('#hq').innerHTML=`Segitiga siku-siku: sisi depan θ = <b>${a}</b>, sisi samping = <b>${b}</b>, sisi miring = <b>${c}</b>. Tentukan <b>${f} θ</b>.`;$('#ha').value='';$('#hf').textContent=''}
+function cH(){let s=$('#ha').value.replace(',','.').trim(),v;try{v=s.includes('/')?s.split('/')[0]/s.split('/')[1]:parseFloat(s)}catch(e){}const ok=Math.abs(v-H.v)<.01;$('#hf').innerHTML=ok?'💪 HULK BANGGA! Benar!':`❌ Belum tepat. Ingat: sin = de/mi, cos = sa/mi, tan = de/sa. (Jawaban: ${+H.v.toFixed(3)})`;if(ok){hc++;if(hc>=3){S.l=1;prog()}}$('#hs').textContent=`Benar: ${hc} (3 benar = misi latihan selesai)`}
+const R=[["Aku sudut lancip yang sin-ku sama dengan cos-ku. Berapa derajatku?","45"],["Segitiga siku-siku bersisi 9 dan 12. Berapa sisi miringku?","15"],["Sin-ku ½ dan cos-ku ½√3. Berapa derajatku?","30"]];
+function rL(){$('#lc').innerHTML=`<div class="card"><div class="hd">${bd('HK')}<h2 style="margin:0">Latihan Hulk: Hitung!</h2></div><p id="hq"></p><input type="text" id="ha" placeholder="Contoh: 3/5 atau 0,6"><button class="btn" onclick="cH()">Periksa</button><button class="btn g" onclick="nH()">Soal Baru</button><div id="hf"></div><small id="hs" class="mini"></small></div><div class="card"><div class="hd">${bd('BW')}<h2 style="margin:0">Teka-teki Black Widow</h2></div>${R.map((r,i)=>`<p>${i+1}. ${r[0]}</p><input type="text" id="r${i}" placeholder="Jawaban (angka)"><button class="btn g" onclick="cR(${i})">Cek</button><span id="rf${i}"></span>`).join('')}</div>`;nH()}
+function cR(i){const ok=$('#r'+i).value.trim()==R[i][1];$('#rf'+i).textContent=ok?'🕷 Benar! Jawabannya '+R[i][1]:'❌ Coba lagi, agen.'}
+const Q=[["sin θ pada segitiga siku-siku adalah …",["sisi samping / sisi miring","sisi depan / sisi samping","sisi depan / sisi miring","sisi miring / sisi depan","sisi samping / sisi depan"],2,"sin θ = depan/miring."],
+["120° sama dengan … radian",["π/3","π/2","2π/3","3π/4","5π/6"],2,"120 × π/180 = 2π/3."],
+["Segitiga siku-siku bersisi tegak 6 dan 8. Sisi miringnya …",["9","10","12","14","7"],1,"c = √(36+64) = √100 = 10."],
+["Segitiga siku-siku bersisi 5, 12, 13. Jika θ di hadapan sisi 5, tan θ = …",["5/13","12/13","5/12","12/5","13/5"],2,"tan θ = depan/samping = 5/12."],
+["sin 30° + cos 60° = …",["½","1","½√3","√2","0"],1,"½ + ½ = 1."],
+["tan 45° = …",["0","½","⅓√3","1","√3"],3,"sin 45° = cos 45°, sehingga tan 45° = 1."],
+["sin²θ + cos²θ = …",["0","1","tan θ","2","sin θ"],1,"Identitas dasar trigonometri."],
+["sin θ = 3/5 (θ lancip). Nilai cos θ = …",["3/4","4/5","5/4","5/3","2/5"],1,"cos²θ = 1 − 9/25 = 16/25 → cos θ = 4/5."],
+["Tangga 10 m membentuk sudut 30° dengan tanah. Tinggi ujung tangga = …",["5 m","5√3 m","10 m","10√3 m","20 m"],0,"t = 10 sin 30° = 10 × ½ = 5 m."],
+["Jarak 30 m dari kaki tiang, sudut elevasi puncak 60°. Tinggi tiang = …",["10√3 m","15 m","30 m","30√3 m","60 m"],3,"t = 30 tan 60° = 30√3 m."]];
+const E=[["Segitiga PQR siku-siku di Q dengan PQ = 12 dan QR = 5. Tentukan PR, sin P, cos P, dan tan P (tulis pecahan, mis. 5/13).",["13","5/13","12/13","5/12"],'all',"PR = √(144+25) = 13; sin P = 5/13; cos P = 12/13; tan P = 5/12."],
+["Hitung nilai sin 60° cos 30° − cos 60° sin 30°.",["1/2","0.5"],'any',"(½√3)(½√3) − (½)(½) = ¾ − ¼ = ½."],
+["Dari titik berjarak 20 m dari kaki pohon, sudut elevasi puncak pohon 60°. Tentukan tinggi pohon (abaikan tinggi mata).",["20√3","20akar3","20*√3","20akar(3)","34.6","34.7"],'any',"t = 20 tan 60° = 20√3 ≈ 34,64 m."]];
+function rE(){$('#ec').innerHTML=`<div class="card hd">${bd('TN')}<div><b>Thanos menantangmu!</b><br><small class="mini">“Hanya yang menguasai trigonometri yang bisa mengalahkanku.” 10 soal PG (70 poin) + 3 esai (30 poin).</small></div></div><div id="ef">`+Q.map((q,i)=>`<div class="card"><b>${i+1}.</b> ${q[0]}${q[1].map((o,k)=>`<label class="op" style="display:block;cursor:pointer"><input type="radio" name="q${i}" value="${k}"> ${'ABCDE'[k]}. ${o}</label>`).join('')}</div>`).join('')+E.map((e,i)=>`<div class="card"><b>Esai ${i+1}.</b> ${e[0]}<input type="text" id="e${i}" placeholder="Tulis jawaban akhirmu"></div>`).join('')+`<button class="btn o" onclick="sE()">⚔ KUMPULKAN JAWABAN</button></div><div id="res"></div>`}
+function sE(){let sc=0,h='';Q.forEach((q,i)=>{const s=document.querySelector(`input[name=q${i}]:checked`),ok=s&&+s.value==q[2];if(ok)sc+=7;h+=`<div class="card"><b>${i+1}.</b> ${ok?'✅':'❌'} Kunci: <b>${'ABCDE'[q[2]]}</b><br><small>${q[3]}</small></div>`});E.forEach((e,i)=>{const v=$('#e'+i).value.toLowerCase().replace(/\s/g,'').replace(/,/g,'.').replace(/×/g,'*'),ok=e[2]=='all'?e[1].every(t=>v.includes(t)):e[1].some(t=>v.includes(t));if(ok)sc+=10;h+=`<div class="card"><b>Esai ${i+1}.</b> ${ok?'✅':'❌'}<br><small>Pembahasan: ${e[3]}</small></div>`});S.e=1;prog();const fb=sc>=85?'🏆 Luar biasa! Thanos kalah, kamu Avenger sejati!':sc>=70?'💪 Bagus! Tinggal sedikit lagi untuk sempurna.':sc>=50?'⚡ Cukup baik. Ulangi materi yang masih keliru.':'🛡 Jangan menyerah! Pelajari lagi materi dan coba kembali.';$('#res').innerHTML=`<div class="card" style="text-align:center"><h2>SKOR: ${sc}/100</h2><p>${fb}</p><button class="btn g" onclick="rE()">Ulangi</button></div>`+h;$('#res').scrollIntoView({behavior:'smooth'})}
+function rR(){const qs=["Apakah kamu memahami konsep dasar trigonometri?","Apakah kamu dapat membedakan sin, cos, dan tan?","Apakah kamu mampu menentukan nilai sudut istimewa?"];$('#rc').innerHTML=`<div class="card">`+qs.map((q,i)=>`<p><b>${i+1}. ${q}</b></p>`+['Sangat Paham','Cukup Paham','Belum Paham'].map(o=>`<label style="margin-right:12px"><input type="radio" name="f${i}"> ${o}</label>`).join('')).join('')+`<p><b>4. Materi apa yang paling sulit?</b></p><select id="fs">${M.map(m=>`<option>${m[0]}</option>`).join('')}</select><p><b>5. Apakah MPI Avengers membantu pemahamanmu?</b></p>`+['Sangat Paham','Cukup Paham','Belum Paham'].map(o=>`<label style="margin-right:12px"><input type="radio" name="f4"> ${o}</label>`).join('')+`<p><b>Refleksi pribadi</b></p><textarea id="ft" rows="4" placeholder="Tulis perasaan dan pengalaman belajarmu…"></textarea><button class="btn" onclick="S.r=1;prog();$('#fo').textContent='🦸 Refleksi tersimpan. Terima kasih, Avenger!'">Simpan Refleksi</button><p id="fo"></p></div>`}
+function rP(){$('#pc').innerHTML=`<div class="card"><div class="hd">${bd('IM')}<div><b>MPI Avengers: Trigonometry Universe</b><br><small class="mini">Matematika Kelas X SMA · Trigonometri</small></div></div><p>Isi data pengembang:</p><input type="text" id="pn" placeholder="Nama pengembang"><input type="text" id="ps" placeholder="Sekolah / Institusi"><input type="text" id="pd" placeholder="Dosen / Guru pembimbing"><button class="btn" onclick="$('#po').innerHTML='<h3>'+($('#pn').value||'Nama Pengembang')+'</h3>'+($('#ps').value||'Institusi')+'<br>Pembimbing: '+($('#pd').value||'-')">Tampilkan Profil</button><div id="po" class="sp"></div></div>`}
+let ac,mt,st=0;const N=[293.66,369.99,440,587.33,440,369.99,329.63,415.3,493.88,659.25,493.88,415.3,392,493.88,587.33,783.99,587.33,493.88,369.99,440,554.37,739.99,554.37,440];
+function tn(f,d,ty,v){const o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(v,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}
+function mus(){try{if(mt){clearInterval(mt);mt=0;$('#mb').textContent='🔇';return}ac=ac||new AudioContext();$('#mb').textContent='🎵';mt=setInterval(()=>{const f=N[st%N.length];tn(f,.4,'sawtooth',.03);if(st%4==0)tn(f/4,.9,'triangle',.1);st++},230)}catch(e){}}
+prog();
+</script></body></html>
